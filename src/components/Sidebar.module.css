@@ -1,0 +1,28 @@
+.sidebar{
+    width: 220px;
+    height: 1000px;
+    color: rgb(74, 80, 9);
+    display: flex;
+    flex-direction: column;
+    padding: 20px;
+    background-color: rgb(221, 168, 206);
+    
+}
+.title{
+    margin-bottom: 20px;
+    font-size: 20px;
+    text-align: center;
+}
+.menu {
+    list-style: none;
+    padding: 0;
+}
+.menuItem {
+    padding: 12px;
+    margin-bottom: 10px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+.menuItem:hover {
+    background-color: antiquewhite;
+}

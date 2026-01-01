@@ -1,0 +1,26 @@
+.navbar {
+    height: 60px;
+    display: flex;
+    align-items: center;
+    padding: 0 20px;
+    gap: 15px;
+    background-color: rgb(117, 24, 24);
+}
+.navbar input {
+    flex: 1;
+    padding: 8px;
+    border-radius: 4px;
+    border: none;
+
+}
+ .navbar button {
+    padding: 8px 14px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+
+}
+.profile {
+    font-size: 22px;
+    cursor: pointer;
+}
